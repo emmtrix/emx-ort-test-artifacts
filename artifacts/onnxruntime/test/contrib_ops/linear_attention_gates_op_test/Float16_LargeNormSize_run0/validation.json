@@ -1,0 +1,15 @@
+{
+  "expects_failure": false,
+  "expected_failure_substring": "",
+  "included_providers": [
+    "CPU"
+  ],
+  "outputs": [
+    {
+      "name": "Y",
+      "relative_error": 0.0040000001899898052,
+      "absolute_error": 0.0040000001899898052,
+      "sort_output": false
+    }
+  ]
+}

@@ -21,6 +21,38 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/bifurcation_detector_op_test/ScalarCurTokensRejected_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/bifurcation_detector_op_test/ScalarPredTokensRejected_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/bifurcation_detector_op_test/ScalarSrcTokensRejected_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/bifurcation_detector_op_test/ZeroElementPrevSuffixMatchIdxNoPredTokens_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/bifurcation_detector_op_test/ZeroElementPrevSuffixMatchIdx_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/causal_conv_with_state_op_test/ChannelsLastOutOfRangeIsRejected_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/causal_conv_with_state_op_test/ChannelsLastRejectsNdimAboveOne_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/causal_conv_with_state_op_test/DilationBelowOneIsRejected_run0",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/causal_conv_with_state_op_test/StateWindowAboveMaxIsRejected_run0",
       "expected_result": "OK"
     },
@@ -65,7 +97,39 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/crop_op_test/Crop_Border_Exceeds_Input_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/crop_op_test/Crop_Border_Exceeds_Input_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/crop_op_test/Crop_Empty_Scale_run0",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/crop_op_test/Crop_Invalid_Scale_Size_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/crop_op_test/Crop_Large_Border_Does_Not_Overflow_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/crop_op_test/Crop_Large_Scale_Does_Not_Overflow_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/crop_op_test/Crop_Negative_Border_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/crop_op_test/Crop_Negative_Scale_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/crop_op_test/Crop_Scale_Exceeds_Input_run0",
       "expected_result": "OK"
     },
     {
@@ -82,6 +146,14 @@
     },
     {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/embed_layer_norm_op_test/EmbedLayerNormNegativePositionIds_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/engram_ops_test/NGramHashMappingRejectsNonPositiveVocabSizeInt32_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/engram_ops_test/NGramHashMappingRejectsNonPositiveVocabSizeInt64_run0",
       "expected_result": "OK"
     },
     {
@@ -118,6 +190,14 @@
     },
     {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/fused_matmul_op_test/DoubleTypeTransposeBatchRankTooLow_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/gated_add_op_test/MismatchedYShape_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/gated_add_op_test/ZeroHiddenDimension_run0",
       "expected_result": "OK"
     },
     {
@@ -401,11 +481,19 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/group_query_attention_op_test/BidirectionalLocalWindowRejected_CPU_run0",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/group_query_attention_op_test/CpuRejectsQKNormWeightInputs_run0",
       "expected_result": "OK"
     },
     {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/group_query_attention_op_test/Int32MaxSeqlensK_OOB_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/group_query_attention_op_test/InvalidCausalValue_CPU_run0",
       "expected_result": "OK"
     },
     {
@@ -481,11 +569,19 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/group_query_attention_op_test/WindowedCacheAttentionBiasRejectsAbsoluteLengthBeyondBias_CPU_run0",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/inverse_test/one_dim_input_fails_run0",
       "expected_result": "OK"
     },
     {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/inverse_test/scalar_input_fails_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/linear_attention_gates_op_test/BetaWithoutB_FailsShapeInference_run0",
       "expected_result": "OK"
     },
     {
@@ -526,6 +622,22 @@
     },
     {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/matmul_bnb4_test/RejectsUndersizedBQuantTensor_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/matmul_fpq4_test/RejectsKnownWrongBShapeLength_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/matmul_fpq4_test/RejectsNegativeBShapeDimension_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/matmul_fpq4_test/RejectsScalarBShape_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/matmul_fpq4_test/RejectsScalarPackedB_run0",
       "expected_result": "OK"
     },
     {
@@ -594,6 +706,62 @@
     },
     {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/nhwc_maxpool_op_test/KernelRankMismatch_S8_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/qembed_layer_norm_op_test/PartialSegmentInputsRejected_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/qembed_layer_norm_op_test/PartialSegmentInputsRejected_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/qembed_layer_norm_op_test/PartialSegmentInputsRejected_run10",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/qembed_layer_norm_op_test/PartialSegmentInputsRejected_run11",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/qembed_layer_norm_op_test/PartialSegmentInputsRejected_run12",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/qembed_layer_norm_op_test/PartialSegmentInputsRejected_run13",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/qembed_layer_norm_op_test/PartialSegmentInputsRejected_run2",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/qembed_layer_norm_op_test/PartialSegmentInputsRejected_run3",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/qembed_layer_norm_op_test/PartialSegmentInputsRejected_run4",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/qembed_layer_norm_op_test/PartialSegmentInputsRejected_run5",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/qembed_layer_norm_op_test/PartialSegmentInputsRejected_run6",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/qembed_layer_norm_op_test/PartialSegmentInputsRejected_run7",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/qembed_layer_norm_op_test/PartialSegmentInputsRejected_run8",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/qembed_layer_norm_op_test/PartialSegmentInputsRejected_run9",
       "expected_result": "OK"
     },
     {
@@ -821,6 +989,10 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/tensor_op_test/ImageScalerEmptyBias_run0",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/tokenizer_test/Tokenizer_InvalidUtf8Input_CharLevel_run0",
       "expected_result": "OK"
     },
@@ -862,6 +1034,10 @@
     },
     {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/word_conv_embedding_test/WordConvEmbedding_rejects_undersized_bias_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/activation_op_test/Gelu_half_run0",
       "expected_result": "OK"
     },
     {
@@ -1241,6 +1417,90 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime/test/contrib_ops/causal_conv_with_state_op_test/ChannelsLastDilated_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/causal_conv_with_state_op_test/ChannelsLastDilated_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/causal_conv_with_state_op_test/ChannelsLastMultipleChannelAxes_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/causal_conv_with_state_op_test/ChannelsLastMultipleChannelAxes_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/causal_conv_with_state_op_test/ChannelsLastNoState_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/causal_conv_with_state_op_test/ChannelsLastNoState_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/causal_conv_with_state_op_test/ChannelsLastSingleTokenDecode_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/causal_conv_with_state_op_test/ChannelsLastSingleTokenDecode_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/causal_conv_with_state_op_test/ChannelsLastWithStateAndBias_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/causal_conv_with_state_op_test/ChannelsLastWithStateAndBias_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/causal_conv_with_state_op_test/DilatedLargerDimensions_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/causal_conv_with_state_op_test/DilatedLargerDimensions_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/causal_conv_with_state_op_test/DilatedNoState_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/causal_conv_with_state_op_test/DilatedNoState_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/causal_conv_with_state_op_test/DilatedSequenceVsTokenByToken_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/causal_conv_with_state_op_test/DilatedSequenceVsTokenByToken_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/causal_conv_with_state_op_test/DilatedSingleTokenDecode_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/causal_conv_with_state_op_test/DilatedSingleTokenDecode_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/causal_conv_with_state_op_test/DilatedWithStateAndBias_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/causal_conv_with_state_op_test/DilatedWithStateAndBias_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/causal_conv_with_state_op_test/DilationOneMatchesDefault_run0",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime/test/contrib_ops/causal_conv_with_state_op_test/KernelSize2_run0",
       "expected_result": "OK"
     },
@@ -1421,7 +1681,15 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime/test/contrib_ops/crop_op_test/Crop_Scale_Overrides_Right_And_Bottom_Borders_run0",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime/test/contrib_ops/crop_op_test/Crop_Scale_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/crop_op_test/Crop_Zero_Sized_Output_run0",
       "expected_result": "OK"
     },
     {
@@ -1681,6 +1949,10 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime/test/contrib_ops/element_wise_ops_test/ZeroLengthBiasIsNoOp_run0",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime/test/contrib_ops/embed_layer_norm_op_test/EmbedLayerNormBatch1_EmbeddingSum_NoMaskIndex_run0",
       "expected_result": "OK"
     },
@@ -1722,6 +1994,98 @@
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/embed_layer_norm_op_test/EmbedLayerNormLargeBatchSmallHiddenSize_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/EngramGateFloat16_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/EngramGateFloat_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/EngramGateMultiIterationReductionFloat16_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/EngramGateMultiIterationReductionFloat_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/EngramGateVectorizedFloat16_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/EngramGateVectorizedFloat_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/EngramGateZeroDotProduct_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/NGramHashMappingBatchedInt32_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/NGramHashMappingBatchedInt64_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/NGramHashMappingChunkedMatchesFullSequenceInt32_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/NGramHashMappingChunkedMatchesFullSequenceInt32_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/NGramHashMappingChunkedMatchesFullSequenceInt32_run2",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/NGramHashMappingChunkedMatchesFullSequenceInt64_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/NGramHashMappingChunkedMatchesFullSequenceInt64_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/NGramHashMappingChunkedMatchesFullSequenceInt64_run2",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/NGramHashMappingEmptySequenceInt32_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/NGramHashMappingEmptySequenceInt32_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/NGramHashMappingEmptySequenceInt64_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/NGramHashMappingEmptySequenceInt64_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/NGramHashMappingInt32_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/NGramHashMappingInt64_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/NGramHashMappingNegativeIdsInt32_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/NGramHashMappingNegativeIdsInt64_run0",
       "expected_result": "OK"
     },
     {
@@ -1778,6 +2142,10 @@
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/fastgelu_op_test/FastGeluWithoutBiasFloat32_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/fastgelu_op_test/ZeroLengthBiasIsNoOp_run0",
       "expected_result": "OK"
     },
     {
@@ -3109,6 +3477,22 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime/test/contrib_ops/gated_add_op_test/EmptyOuterDimension_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/gated_add_op_test/Float16_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/gated_add_op_test/Float_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/gated_add_op_test/RankOne_run0",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime/test/contrib_ops/gather_block_quantized_op_test/GatherAxis0NoZeroPoints_2Bits_Uint8_run0",
       "expected_result": "OK"
     },
@@ -3781,11 +4165,19 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/BidirectionalMask_CPU_run0",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/BoundaryValidSeqlensKWithLargerPast_run0",
       "expected_result": "OK"
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/BoundaryValidSeqlensK_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/CausalMaskDefaultsToEnabled_CPU_run0",
       "expected_result": "OK"
     },
     {
@@ -3853,6 +4245,10 @@
       "expected_result": "test_data_set_0 output_0 (output): FAIL - values differ"
     },
     {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/QuantizedWindowedCacheRaggedBiasOffsetsDecode_CPU_run0",
+      "expected_result": "test_data_set_0 output_0 (output): FAIL - values differ"
+    },
+    {
       "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SeqlensKLegacy2DShapeMultiBatch_run0",
       "expected_result": "OK"
     },
@@ -3897,6 +4293,10 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/WindowedCacheAttentionBiasWithPositionIds_CPU_run0",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime/test/contrib_ops/inverse_test/four_by_four_batches_float_run0",
       "expected_result": "OK"
     },
@@ -3915,6 +4315,86 @@
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/inverse_test/two_by_two_float_run0",
       "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/ContribLayerNorm_DoubleInputFloatStatistics_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/ContribLayerNorm_MLFloat16_MeanInvStdDev_FloatPrecision_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/ContribLayerNorm_Opset1_LargerNormSize_run0",
+      "expected_result": "Numpy_type 256 can't be converted to MLDataType."
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/ContribLayerNorm_Opset1_SmallNormSize_run0",
+      "expected_result": "Numpy_type 256 can't be converted to MLDataType."
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/LayerNorm17_GenericBroadcast_run0",
+      "expected_result": "Numpy_type 256 can't be converted to MLDataType."
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/LayerNorm17_LargerNormSize_run0",
+      "expected_result": "Numpy_type 256 can't be converted to MLDataType."
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/LayerNorm17_MLFloat16_MeanInvStdDev_FloatPrecision_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/LayerNorm17_MeanInvStdDev_FloatPrecision_run0",
+      "expected_result": "Numpy_type 256 can't be converted to MLDataType."
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/LayerNorm17_MeanInvStdDev_LargerNorm_run0",
+      "expected_result": "Numpy_type 256 can't be converted to MLDataType."
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/LayerNorm17_NoBias_run0",
+      "expected_result": "Numpy_type 256 can't be converted to MLDataType."
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/LayerNorm17_NonMultipleOfVectorWidth_run0",
+      "expected_result": "Numpy_type 256 can't be converted to MLDataType."
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/LayerNorm17_PrePack_ScaleBiasInitializers_run0",
+      "expected_result": "Numpy_type 256 can't be converted to MLDataType."
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/LayerNorm17_PrePack_ScaleBiasInitializers_run1",
+      "expected_result": "Numpy_type 256 can't be converted to MLDataType."
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/LayerNorm17_SmallNormSize_run0",
+      "expected_result": "Numpy_type 256 can't be converted to MLDataType."
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/SimplifiedLayerNorm_DoubleInputFloatStatistics_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/SimplifiedLayerNorm_LargerNormSize_run0",
+      "expected_result": "Numpy_type 256 can't be converted to MLDataType."
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/SimplifiedLayerNorm_NonMultipleOfVectorWidth_run0",
+      "expected_result": "Numpy_type 256 can't be converted to MLDataType."
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/SimplifiedLayerNorm_SmallNormSize_run0",
+      "expected_result": "Numpy_type 256 can't be converted to MLDataType."
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/SkipLayerNorm_Statistics_run0",
+      "expected_result": "Numpy_type 256 can't be converted to MLDataType."
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/SkipSimplifiedLayerNorm_Statistics_run0",
+      "expected_result": "Numpy_type 256 can't be converted to MLDataType."
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_op_test/BERTLayerNorm_NoBias_run0",
@@ -4069,6 +4549,50 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime/test/contrib_ops/linear_attention_gates_op_test/Float16_LargeNormSize_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/linear_attention_gates_op_test/Float16_PerHead_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/linear_attention_gates_op_test/Float16_Prefill_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/linear_attention_gates_op_test/Float16_RaggedTail_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/linear_attention_gates_op_test/Float16_SmallNormSize_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/linear_attention_gates_op_test/Float16_SpeculativeDecodeTile_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/linear_attention_gates_op_test/Float_DecayOnly_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/linear_attention_gates_op_test/Float_Decode_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/linear_attention_gates_op_test/Float_PerHead_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/linear_attention_gates_op_test/Float_SingleGroup_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/linear_attention_gates_op_test/Float_SpeculativeDecodeTile_run0",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime/test/contrib_ops/linear_attention_op_test/DeltaRule_MultiChunk_run0",
       "expected_result": "OK"
     },
@@ -4078,6 +4602,10 @@
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/linear_attention_op_test/DeltaRule_SingleToken_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/linear_attention_op_test/DeltaRule_StandardGQA_N4_run0",
       "expected_result": "OK"
     },
     {
@@ -4174,6 +4702,10 @@
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/linear_attention_op_test/GatedRule_SingleToken_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/linear_attention_op_test/GatedRule_StandardGQA_N4_run0",
       "expected_result": "OK"
     },
     {
@@ -12981,14 +13513,6 @@
       "expected_result": "OK"
     },
     {
-      "path": "artifacts/onnxruntime/test/contrib_ops/matmul_fpq4_test/MatMul2DBlkZp_run0",
-      "expected_result": "OK"
-    },
-    {
-      "path": "artifacts/onnxruntime/test/contrib_ops/matmul_fpq4_test/MatMul2DSym_run0",
-      "expected_result": "OK"
-    },
-    {
       "path": "artifacts/onnxruntime/test/contrib_ops/matmul_integer16_test/MatMulInteger16_1_run0",
       "expected_result": "OK"
     },
@@ -19626,6 +20150,14 @@
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/skiplayernorm_op_test/SkipLayerNormPrePack_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/skiplayernorm_op_test/SkipLayerNormStatistics_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/skiplayernorm_op_test/SkipSimplifiedLayerNormStatistics_run0",
       "expected_result": "OK"
     },
     {
