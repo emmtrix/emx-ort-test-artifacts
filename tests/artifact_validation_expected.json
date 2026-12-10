@@ -641,6 +641,10 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/matmul_fpq4_test/RejectsWrongPackedBSize_run0",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/matmul_integer_to_float_test/BiasShapeMismatch_LargerBias_run0",
       "expected_result": "OK"
     },
@@ -4326,19 +4330,19 @@
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/ContribLayerNorm_Opset1_LargerNormSize_run0",
-      "expected_result": "Numpy_type 256 can't be converted to MLDataType."
+      "expected_result": "OK"
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/ContribLayerNorm_Opset1_SmallNormSize_run0",
-      "expected_result": "Numpy_type 256 can't be converted to MLDataType."
+      "expected_result": "OK"
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/LayerNorm17_GenericBroadcast_run0",
-      "expected_result": "Numpy_type 256 can't be converted to MLDataType."
+      "expected_result": "OK"
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/LayerNorm17_LargerNormSize_run0",
-      "expected_result": "Numpy_type 256 can't be converted to MLDataType."
+      "expected_result": "OK"
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/LayerNorm17_MLFloat16_MeanInvStdDev_FloatPrecision_run0",
@@ -4346,31 +4350,31 @@
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/LayerNorm17_MeanInvStdDev_FloatPrecision_run0",
-      "expected_result": "Numpy_type 256 can't be converted to MLDataType."
+      "expected_result": "OK"
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/LayerNorm17_MeanInvStdDev_LargerNorm_run0",
-      "expected_result": "Numpy_type 256 can't be converted to MLDataType."
+      "expected_result": "OK"
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/LayerNorm17_NoBias_run0",
-      "expected_result": "Numpy_type 256 can't be converted to MLDataType."
+      "expected_result": "OK"
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/LayerNorm17_NonMultipleOfVectorWidth_run0",
-      "expected_result": "Numpy_type 256 can't be converted to MLDataType."
+      "expected_result": "OK"
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/LayerNorm17_PrePack_ScaleBiasInitializers_run0",
-      "expected_result": "Numpy_type 256 can't be converted to MLDataType."
+      "expected_result": "OK"
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/LayerNorm17_PrePack_ScaleBiasInitializers_run1",
-      "expected_result": "Numpy_type 256 can't be converted to MLDataType."
+      "expected_result": "OK"
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/LayerNorm17_SmallNormSize_run0",
-      "expected_result": "Numpy_type 256 can't be converted to MLDataType."
+      "expected_result": "OK"
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/SimplifiedLayerNorm_DoubleInputFloatStatistics_run0",
@@ -4378,23 +4382,23 @@
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/SimplifiedLayerNorm_LargerNormSize_run0",
-      "expected_result": "Numpy_type 256 can't be converted to MLDataType."
+      "expected_result": "OK"
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/SimplifiedLayerNorm_NonMultipleOfVectorWidth_run0",
-      "expected_result": "Numpy_type 256 can't be converted to MLDataType."
+      "expected_result": "OK"
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/SimplifiedLayerNorm_SmallNormSize_run0",
-      "expected_result": "Numpy_type 256 can't be converted to MLDataType."
+      "expected_result": "OK"
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/SkipLayerNorm_Statistics_run0",
-      "expected_result": "Numpy_type 256 can't be converted to MLDataType."
+      "expected_result": "OK"
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_bf16_cpu_test/SkipSimplifiedLayerNorm_Statistics_run0",
-      "expected_result": "Numpy_type 256 can't be converted to MLDataType."
+      "expected_result": "OK"
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_op_test/BERTLayerNorm_NoBias_run0",
@@ -13510,6 +13514,14 @@
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/matmul_bnb4_test/Float32_run99",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/matmul_fpq4_test/MatMul2DBlkZp_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/matmul_fpq4_test/MatMul2DSym_run0",
       "expected_result": "OK"
     },
     {
