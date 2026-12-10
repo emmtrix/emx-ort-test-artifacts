@@ -136,6 +136,40 @@ def test_helper_source_files_skips_webgpu_helpers(tmp_path: Path) -> None:
     assert helper_sources == [cpu_source.resolve()]
 
 
+def test_helper_source_files_skips_webgpu_provider_helpers(tmp_path: Path) -> None:
+    """Skip webgpu provider helper sources, which need the Dawn SDK this build lacks."""
+    module = load_script_module()
+    ort_repo_root = tmp_path / "onnxruntime-org"
+    ort_source_root = ort_repo_root / "onnxruntime"
+    source_file = ort_source_root / "test" / "contrib_ops" / "causal_conv_with_state_op_test.cc"
+    source_file.parent.mkdir(parents=True, exist_ok=True)
+    source_file.write_text(
+        '\n'.join(
+            [
+                '#include "core/providers/webgpu/webgpu_context.h"',
+                '#include "core/graph/node_attr_utils.h"',
+                "",
+            ]
+        ),
+        encoding="utf-8",
+    )
+
+    webgpu_header = ort_source_root / "core" / "providers" / "webgpu" / "webgpu_context.h"
+    webgpu_header.parent.mkdir(parents=True, exist_ok=True)
+    webgpu_header.write_text("// header\n", encoding="utf-8")
+    (webgpu_header.with_suffix(".cc")).write_text("// webgpu provider helper\n", encoding="utf-8")
+
+    graph_header = ort_source_root / "core" / "graph" / "node_attr_utils.h"
+    graph_header.parent.mkdir(parents=True, exist_ok=True)
+    graph_header.write_text("// header\n", encoding="utf-8")
+    graph_source = graph_header.with_suffix(".cc")
+    graph_source.write_text("// graph helper\n", encoding="utf-8")
+
+    helper_sources = module.helper_source_files(source_file, ort_repo_root)
+
+    assert helper_sources == [graph_source.resolve()]
+
+
 def test_run_runtime_extractor_includes_disabled_gtest_cases(
     tmp_path: Path,
     monkeypatch,

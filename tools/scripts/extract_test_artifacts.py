@@ -289,6 +289,10 @@ def optional_lld_linker_cmake_args() -> list[str]:
 
 def helper_source_files(source_file: Path, ort_repo_root: Path) -> list[Path]:
     """Return helper implementation files that should be included for one test source."""
+    # Webgpu helper implementations only build in a webgpu-enabled ORT build: they
+    # reach for provider headers and the Dawn SDK, neither of which this CPU build
+    # configures. Tests that include a webgpu header still compile without them.
+    webgpu_helper_prefixes = ("contrib_ops/webgpu/", "core/providers/webgpu/")
     ort_source_root = ort_repo_root / "onnxruntime"
     include_pattern = re.compile(r'#include\s+"([^"]+)"')
     source_text = source_file.read_text(encoding="utf-8", errors="ignore")
@@ -299,7 +303,7 @@ def helper_source_files(source_file: Path, ort_repo_root: Path) -> list[Path]:
         if not include_path.endswith(".h"):
             continue
         normalized_include_path = include_path.replace("\\", "/")
-        if normalized_include_path.startswith("contrib_ops/webgpu/"):
+        if normalized_include_path.startswith(webgpu_helper_prefixes):
             continue
         candidate = ort_source_root / Path(include_path).with_suffix(".cc")
         if candidate.exists():
