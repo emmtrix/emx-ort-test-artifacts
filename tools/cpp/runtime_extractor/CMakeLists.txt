@@ -37,6 +37,9 @@ function(emx_apply_runtime_extractor_target_settings target_name)
       "${EMX_ORT_REPO_ROOT}"
       "${EMX_ORT_SOURCE_ROOT}/onnxruntime"
       "${EMX_ORT_SOURCE_ROOT}/include/onnxruntime"
+      # Public provider option headers include "onnxruntime_c_api.h" unqualified,
+      # so the session include directory has to be searchable on its own.
+      "${EMX_ORT_SOURCE_ROOT}/include/onnxruntime/core/session"
       "${CMAKE_BINARY_DIR}/onnxruntime"
       "${CMAKE_BINARY_DIR}/generated"
   )
