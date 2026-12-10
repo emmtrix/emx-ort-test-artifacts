@@ -5,6 +5,14 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/attention_op_test/PrePackRejectsNonpositiveQkvHiddenSize_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/attention_op_test/PrePackRejectsQkvHiddenSizeMismatch_run0",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/bifurcation_detector_op_test/LargeNegativePrevSuffixMatchIdx_run0",
       "expected_result": "OK"
     },
@@ -41,6 +49,10 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/causal_conv_with_state_op_test/ChannelsLastInputRankBelowThreeIsRejected_run0",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/causal_conv_with_state_op_test/ChannelsLastOutOfRangeIsRejected_run0",
       "expected_result": "OK"
     },
@@ -49,11 +61,27 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/causal_conv_with_state_op_test/DilationAboveIntMaxIsRejected_run0",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/causal_conv_with_state_op_test/DilationBelowOneIsRejected_run0",
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/causal_conv_with_state_op_test/InputRankMismatchIsRejected_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/causal_conv_with_state_op_test/NdimOutOfRangeIsRejected_run0",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/causal_conv_with_state_op_test/StateWindowAboveMaxIsRejected_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/causal_conv_with_state_op_test/WeightRankMismatchIsRejected_run0",
       "expected_result": "OK"
     },
     {
@@ -73,7 +101,19 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/conv_transpose_with_dynamic_pads_test/ConvTransposeWithDynamicPads_LongerWeightRank_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/conv_transpose_with_dynamic_pads_test/ConvTransposeWithDynamicPads_MissingPadsRejectedAtRuntime_run0",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/conv_transpose_with_dynamic_pads_test/ConvTransposeWithDynamicPads_NegativePads_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/conv_transpose_with_dynamic_pads_test/ConvTransposeWithDynamicPads_ShorterWeightRank_run0",
       "expected_result": "OK"
     },
     {
@@ -157,6 +197,70 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/engram_ops_test/NGramHashMappingRejectsRankOneEosTokenIdInt32_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/engram_ops_test/NGramHashMappingRejectsRankOneEosTokenIdInt64_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingEosTokenIdRankOneRejectedInt32_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingEosTokenIdRankOneRejectedInt64_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingRejectsDescendingOffsets_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingRejectsInvalidCaptureCountShape_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingRejectsNonPositiveVocabSizeInt32_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingRejectsNonPositiveVocabSizeInt64_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingRejectsNonzeroFirstOffset_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingRejectsRepeatedOffsets_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingRejectsWrongFinalOffset_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingShapeInferenceRejectsEmptyCuSeqlensWithoutPresentIds_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingShapeInferenceRejectsEmptyCuSeqlens_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingShapeInferenceRejectsNon1DCuSeqlensWithoutPresentIds_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingShapeInferenceRejectsSingleElementCuSeqlensWithoutPresentIds_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingShapeInferenceRejectsSingleElementCuSeqlens_run0",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/expand_dims_test/MalformedConstInitializerAxisFailsShapeInference_run0",
       "expected_result": "OK"
     },
@@ -198,6 +302,10 @@
     },
     {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/gated_add_op_test/ZeroHiddenDimension_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/gather_block_quantized_op_test/FpInvalidBlockSizeThrows_run0",
       "expected_result": "OK"
     },
     {
@@ -249,30 +357,6 @@
       "expected_result": "OK"
     },
     {
-      "path": "artifacts/onnxruntime-negative/test/contrib_ops/gather_block_quantized_op_test/InvalidIndices_run0",
-      "expected_result": "OK"
-    },
-    {
-      "path": "artifacts/onnxruntime-negative/test/contrib_ops/gather_block_quantized_op_test/InvalidIndices_run1",
-      "expected_result": "OK"
-    },
-    {
-      "path": "artifacts/onnxruntime-negative/test/contrib_ops/gather_block_quantized_op_test/InvalidIndices_run2",
-      "expected_result": "OK"
-    },
-    {
-      "path": "artifacts/onnxruntime-negative/test/contrib_ops/gather_block_quantized_op_test/InvalidIndices_run3",
-      "expected_result": "OK"
-    },
-    {
-      "path": "artifacts/onnxruntime-negative/test/contrib_ops/gather_block_quantized_op_test/InvalidIndices_run4",
-      "expected_result": "OK"
-    },
-    {
-      "path": "artifacts/onnxruntime-negative/test/contrib_ops/gather_block_quantized_op_test/InvalidIndices_run5",
-      "expected_result": "OK"
-    },
-    {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/gather_block_quantized_op_test/InvalidQuantizeAxis_run0",
       "expected_result": "OK"
     },
@@ -313,6 +397,22 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/gather_block_quantized_op_test/NotSupportedBits_run12",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/gather_block_quantized_op_test/NotSupportedBits_run13",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/gather_block_quantized_op_test/NotSupportedBits_run14",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/gather_block_quantized_op_test/NotSupportedBits_run15",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/gather_block_quantized_op_test/NotSupportedBits_run2",
       "expected_result": "OK"
     },
@@ -342,6 +442,10 @@
     },
     {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/gather_block_quantized_op_test/NotSupportedBits_run9",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/gather_block_quantized_op_test/PackedUInt8RejectsEqualAxesWithScalarIndices_run0",
       "expected_result": "OK"
     },
     {
@@ -489,11 +593,27 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/group_query_attention_op_test/EmptyTotalSequenceLengthInitializerRejected_run0",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/group_query_attention_op_test/Int32MaxSeqlensK_OOB_run0",
       "expected_result": "OK"
     },
     {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/group_query_attention_op_test/InvalidCausalValue_CPU_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/group_query_attention_op_test/InvalidDynamicCacheLayoutWithEmptyPast_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/group_query_attention_op_test/InvalidDynamicCacheLayout_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/group_query_attention_op_test/MismatchedRotaryCacheShapes_run0",
       "expected_result": "OK"
     },
     {
@@ -533,14 +653,6 @@
       "expected_result": "OK"
     },
     {
-      "path": "artifacts/onnxruntime-negative/test/contrib_ops/group_query_attention_op_test/SeqlensKExceedsEmptyPastBuffer_OOBRead_run0",
-      "expected_result": "OK"
-    },
-    {
-      "path": "artifacts/onnxruntime-negative/test/contrib_ops/group_query_attention_op_test/SeqlensKExceedsPastBuffer_OOBRead_run0",
-      "expected_result": "OK"
-    },
-    {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/group_query_attention_op_test/SeqlensKInvalidFactoredShape_run0",
       "expected_result": "OK"
     },
@@ -557,7 +669,27 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/group_query_attention_op_test/SharedKV_AsymmetricPresentOutputsRejected_CPU_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/group_query_attention_op_test/SharedKV_AsymmetricPresentOutputsRejected_CPU_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/group_query_attention_op_test/SharedKV_AsymmetricPresentOutputsRejected_CPU_run2",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/group_query_attention_op_test/SharedKV_AsymmetricPresentOutputsRejected_CPU_run3",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/group_query_attention_op_test/SharedKV_EmptyKV_NoPast_Rejected_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/group_query_attention_op_test/TotalSeqLenLessThanKvSequenceLength_run0",
       "expected_result": "OK"
     },
     {
@@ -581,7 +713,23 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/layer_norm_op_test/LayerNorm_AxisExceedsRank_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/layer_norm_op_test/LayerNorm_AxisExceedsRank_run1",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/linear_attention_gates_op_test/BetaWithoutB_FailsShapeInference_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/linear_attention_gates_op_test/InvalidActivationFails_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/linear_attention_gates_op_test/ShapeValidationIntact_run0",
       "expected_result": "OK"
     },
     {
@@ -641,10 +789,6 @@
       "expected_result": "OK"
     },
     {
-      "path": "artifacts/onnxruntime-negative/test/contrib_ops/matmul_fpq4_test/RejectsWrongPackedBSize_run0",
-      "expected_result": "OK"
-    },
-    {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/matmul_integer_to_float_test/BiasShapeMismatch_LargerBias_run0",
       "expected_result": "OK"
     },
@@ -677,6 +821,46 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/moe_test/QMoETest_CPU_Int2_InvalidHiddenSize_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/moe_test/QMoETest_MixedWidthBlockWiseZeroPoints_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/moe_test/QMoETest_MixedWidthBlockWiseZeroPoints_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/moe_test/QMoETest_MixedWidthContract_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/moe_test/QMoETest_MixedWidthFusedSwiGLURequiresMatchingFC1AndFC3_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/moe_test/QMoETest_MixedWidthInvalidFC1Shape_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/moe_test/QMoETest_MixedWidthNonSquareLayouts_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/moe_test/QMoETest_MixedWidthNonSquareLayouts_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/moe_test/QMoETest_MixedWidthRowWiseZeroPoints_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/moe_test/QMoETest_MixedWidthRowWiseZeroPoints_run1",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/mrotary_embedding_op_test/RejectsMropeSectionSumOverflow_run0",
       "expected_result": "OK"
     },
@@ -697,7 +881,71 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/multihead_attention_op_test/SharedCacheRejectsDistinctValueHeadSize_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/multihead_attention_op_test/SharedCacheRejectsSequenceBeyondCapacity_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/multihead_attention_op_test/SharedCacheRequiresPresentOutputs_run0",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/murmur_hash3_test/UnsupportedInputType_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/nchwc_ops_test/ConvRejectsInputChannelCountOverflow_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/nchwc_ops_test/ConvRejectsInvalidFilterRank_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/nchwc_ops_test/ConvRejectsInvalidGroup_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/nchwc_ops_test/ConvRejectsInvalidInputRank_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/nchwc_ops_test/ConvRejectsMismatchedBias_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/nchwc_ops_test/ConvRejectsNonVectorBias_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/nchwc_ops_test/ConvRejectsUnalignedOutputChannelsPerGroup_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/nchwc_ops_test/ConvRejectsUnalignedOutputChannels_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/nchwc_ops_test/ConvRejectsUnsupportedGroupedLayout_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/nchwc_ops_test/ConvRejectsZeroInputChannelsPerGroup_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/nchwc_ops_test/ConvRejectsZeroOutputChannels_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/nchwc_ops_test/ReorderOutputRejectsExtraChannelBlock_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/nchwc_ops_test/ReorderOutputRejectsUnalignedInputChannels_run0",
       "expected_result": "OK"
     },
     {
@@ -873,6 +1121,18 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/quantize_lstm_op_test/RejectsUnrepresentableOutputStrideBeforeAllocation_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/quantize_lstm_op_test/RejectsUnrepresentableOutputStrideBeforeAllocation_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/quantize_lstm_op_test/RejectsUnrepresentableOutputStrideBeforeAllocation_run2",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/rotary_embedding_op_test/ContribRotaryEmbedding_PositionIds_ExceedsMaxSeqLen_run0",
       "expected_result": "OK"
     },
@@ -974,6 +1234,10 @@
     },
     {
       "path": "artifacts/onnxruntime-negative/test/contrib_ops/sparse_attention_op_test/RejectsBlockRowIndicesNonMonotonic_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime-negative/test/contrib_ops/sparse_attention_op_test/RejectsEmptyTotalSequenceLengthInitializer_run0",
       "expected_result": "OK"
     },
     {
@@ -2017,6 +2281,14 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/EngramGateNormedFloat16_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/EngramGateNormedFloat_run0",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/EngramGateVectorizedFloat16_run0",
       "expected_result": "OK"
     },
@@ -2077,6 +2349,54 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/NGramHashMappingEosAcrossChunksInt32_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/NGramHashMappingEosAcrossChunksInt32_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/NGramHashMappingEosAcrossChunksInt32_run2",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/NGramHashMappingEosAcrossChunksInt64_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/NGramHashMappingEosAcrossChunksInt64_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/NGramHashMappingEosAcrossChunksInt64_run2",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/NGramHashMappingEosInteriorPastInt32_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/NGramHashMappingEosInteriorPastInt64_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/NGramHashMappingEosResetInt32_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/NGramHashMappingEosResetInt64_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/NGramHashMappingHeadOffsetsInt32_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/NGramHashMappingHeadOffsetsInt64_run0",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/NGramHashMappingInt32_run0",
       "expected_result": "OK"
     },
@@ -2090,6 +2410,118 @@
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/NGramHashMappingNegativeIdsInt64_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/NGramHashMappingSegmentIdsInt32_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/NGramHashMappingSegmentIdsInt64_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingChunkedMatchesFullSequenceInt32_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingChunkedMatchesFullSequenceInt32_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingChunkedMatchesFullSequenceInt32_run2",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingChunkedMatchesFullSequenceInt64_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingChunkedMatchesFullSequenceInt64_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingChunkedMatchesFullSequenceInt64_run2",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingEosPaddingInt32_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingEosPaddingInt64_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingHeadOffsetsOverflowInt32_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingHeadOffsetsOverflowInt64_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingMatchesPerSequenceInt32_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingMatchesPerSequenceInt64_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingNegativeIdsInt32_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingNegativeIdsInt64_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingNoCrossSequenceLeakageInt32_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingNoCrossSequenceLeakageInt64_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingQwenInt32_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingQwenInt64_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingSegmentStateInt32_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingSegmentStateInt32_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingSegmentStateInt64_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingSegmentStateInt64_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingStateUpdateEosFillInt32_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingStateUpdateEosFillInt64_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingStateUpdateInt32_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/engram_ops_test/VarlenNGramHashMappingStateUpdateInt64_run0",
       "expected_result": "OK"
     },
     {
@@ -3497,6 +3929,50 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime/test/contrib_ops/gather_block_quantized_op_test/Fp4BasicPerRowScale_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/gather_block_quantized_op_test/Fp4OddLogicalDimension_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/gather_block_quantized_op_test/Fp4OddRowsStartOnHighNibble_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/gather_block_quantized_op_test/FpBasicPerRowScale_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/gather_block_quantized_op_test/FpEmptyTrailingDimension_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/gather_block_quantized_op_test/FpFloat16Output_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/gather_block_quantized_op_test/FpGlobalPerTensorScale_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/gather_block_quantized_op_test/FpInvalidOutOfRangeIndexZeroFills_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/gather_block_quantized_op_test/FpRank3NonLeadingGatherAxisDifferentQuantizeAxis_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/gather_block_quantized_op_test/FpSubRowBlockScale_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/gather_block_quantized_op_test/FpValidNegativeIndices_run0",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime/test/contrib_ops/gather_block_quantized_op_test/GatherAxis0NoZeroPoints_2Bits_Uint8_run0",
       "expected_result": "OK"
     },
@@ -3662,6 +4138,22 @@
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/gather_block_quantized_op_test/GatherAxis0NoZeroPoints_run9",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/gather_block_quantized_op_test/GatherAxis0Uint8DequantBatchBoundary_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/gather_block_quantized_op_test/GatherAxis0Uint8DequantBatchBoundary_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/gather_block_quantized_op_test/GatherAxis0Uint8DequantBatchBoundary_run2",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/gather_block_quantized_op_test/GatherAxis0Uint8DequantBatchBoundary_run3",
       "expected_result": "OK"
     },
     {
@@ -4121,6 +4613,30 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime/test/contrib_ops/gather_block_quantized_op_test/InvalidIndices_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/gather_block_quantized_op_test/InvalidIndices_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/gather_block_quantized_op_test/InvalidIndices_run2",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/gather_block_quantized_op_test/InvalidIndices_run3",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/gather_block_quantized_op_test/InvalidIndices_run4",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/gather_block_quantized_op_test/InvalidIndices_run5",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime/test/contrib_ops/gridsample_test/gridsample_aligncorners_true_run0",
       "expected_result": "OK"
     },
@@ -4297,7 +4813,487 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_BatchedPrefillAndDecode_CPU_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_BatchedPrefillAndDecode_CPU_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_BatchedPrefillAndDecode_CPU_run10",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_BatchedPrefillAndDecode_CPU_run11",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_BatchedPrefillAndDecode_CPU_run12",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_BatchedPrefillAndDecode_CPU_run13",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_BatchedPrefillAndDecode_CPU_run14",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_BatchedPrefillAndDecode_CPU_run15",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_BatchedPrefillAndDecode_CPU_run2",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_BatchedPrefillAndDecode_CPU_run3",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_BatchedPrefillAndDecode_CPU_run4",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_BatchedPrefillAndDecode_CPU_run5",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_BatchedPrefillAndDecode_CPU_run6",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_BatchedPrefillAndDecode_CPU_run7",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_BatchedPrefillAndDecode_CPU_run8",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_BatchedPrefillAndDecode_CPU_run9",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run10",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run11",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run12",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run13",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run14",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run15",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run16",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run17",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run18",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run19",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run2",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run20",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run21",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run22",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run23",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run24",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run25",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run26",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run27",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run28",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run29",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run3",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run30",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run31",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run32",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run33",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run34",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run35",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run36",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run37",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run38",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run39",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run4",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run40",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run41",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run42",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run43",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run44",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run45",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run46",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run47",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run48",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run49",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run5",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run50",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run51",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run52",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run53",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run54",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run55",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run56",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run57",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run58",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run59",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run6",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run60",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run61",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run62",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run63",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run64",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run65",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run66",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run67",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run68",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run69",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run7",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run8",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/SharedKV_ReadOnlyCache_Reference_CPU_run9",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/WindowedCacheAttentionBiasWithPositionIds_CPU_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/WindowedCacheMultiTokenStepMatchesSingleTokenSteps_CPU_run0",
+      "expected_result": "test_data_set_0 output_0 (output): FAIL - values differ"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/WindowedCacheMultiTokenStepMatchesSingleTokenSteps_CPU_run1",
+      "expected_result": "test_data_set_0 output_0 (output): FAIL - values differ"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/WindowedCacheMultiTokenStepMatchesSingleTokenSteps_CPU_run2",
+      "expected_result": "test_data_set_0 output_0 (output): FAIL - values differ"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/WindowedCacheMultiTokenStepMatchesSingleTokenSteps_CPU_run3",
+      "expected_result": "test_data_set_0 output_0 (output): FAIL - values differ"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/WindowedCacheMultiTokenStepMatchesSingleTokenSteps_CPU_run4",
+      "expected_result": "test_data_set_0 output_0 (output): FAIL - values differ"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/WindowedCacheMultiTokenStepMatchesSingleTokenSteps_CPU_run5",
+      "expected_result": "test_data_set_0 output_0 (output): FAIL - values differ"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/WindowedCacheRejectedDraftTokensNeedNoCacheEdit_CPU_run0",
+      "expected_result": "test_data_set_0 output_0 (output): FAIL - values differ"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/WindowedCacheRejectedDraftTokensNeedNoCacheEdit_CPU_run1",
+      "expected_result": "test_data_set_0 output_0 (output): FAIL - values differ"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/WindowedCacheRejectedDraftTokensNeedNoCacheEdit_CPU_run2",
+      "expected_result": "test_data_set_0 output_0 (output): FAIL - values differ"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/WindowedCacheRejectedDraftTokensNeedNoCacheEdit_CPU_run3",
+      "expected_result": "test_data_set_0 output_0 (output): FAIL - values differ"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/WindowedCacheRejectedDraftTokensNeedNoCacheEdit_CPU_run4",
+      "expected_result": "test_data_set_0 output_0 (output): FAIL - values differ"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/WindowedCacheResidentRangeMatchesSpec_CPU_run0",
+      "expected_result": "test_data_set_0 output_0 (output): FAIL - values differ"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/WindowedCacheResidentRangeMatchesSpec_CPU_run1",
+      "expected_result": "test_data_set_0 output_0 (output): FAIL - values differ"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/WindowedCacheResidentRangeMatchesSpec_CPU_run2",
+      "expected_result": "test_data_set_0 output_0 (output): FAIL - values differ"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/WindowedCacheResidentRangeMatchesSpec_CPU_run3",
+      "expected_result": "test_data_set_0 output_0 (output): FAIL - values differ"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/WindowedCacheResidentRangeMatchesSpec_CPU_run4",
+      "expected_result": "test_data_set_0 output_0 (output): FAIL - values differ"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/WindowedCacheResidentRangeMatchesSpec_CPU_run5",
+      "expected_result": "test_data_set_0 output_0 (output): FAIL - values differ"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/WindowedCacheResidentRangeMatchesSpec_CPU_run6",
+      "expected_result": "test_data_set_0 output_0 (output): FAIL - values differ"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/group_query_attention_op_test/WindowedCacheResidentRangeMatchesSpec_CPU_run7",
+      "expected_result": "test_data_set_0 output_0 (output): FAIL - values differ"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/hyper_connection_op_test/BranchwiseRMSNormBranchScaleFloat32Overflow_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/hyper_connection_op_test/BranchwiseRMSNormFlattenedWithoutScale_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/hyper_connection_op_test/BranchwiseRMSNormGroupedBranchScale_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/hyper_connection_op_test/BranchwiseRMSNormGroupedSharedScale_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/hyper_connection_op_test/BranchwiseRMSNormMixedScaleType_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/hyper_connection_op_test/BranchwiseRMSNormSharedScaleFloat16Precision_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/hyper_connection_op_test/PostMixFeatureGatesAndStreamMatrix_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/hyper_connection_op_test/PostMixFlattenedBranchGate_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/hyper_connection_op_test/PostMixIdentityAndBranchGates_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/hyper_connection_op_test/PreMixFlattenedFeatureGates_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/hyper_connection_op_test/PreMixGroupedBranchGates_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/hyper_connection_op_test/PreMixMixedInputTypes_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/hyper_connection_op_test/ScaledSiLUDefaultScaleAndAlpha_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/hyper_connection_op_test/ScaledSiLUFloat16Rounding_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/hyper_connection_op_test/ScaledSiLU_run0",
       "expected_result": "OK"
     },
     {
@@ -4422,6 +5418,10 @@
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_op_test/LayerNorm_ConstantWeights_LargeInput_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/layer_norm_op_test/LayerNorm_Float16_OptimizedRowWithStats_run0",
       "expected_result": "OK"
     },
     {
@@ -4569,6 +5569,10 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime/test/contrib_ops/linear_attention_gates_op_test/Float16_Sigmoid_Prefill_run0",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime/test/contrib_ops/linear_attention_gates_op_test/Float16_SmallNormSize_run0",
       "expected_result": "OK"
     },
@@ -4585,7 +5589,23 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime/test/contrib_ops/linear_attention_gates_op_test/Float_ExplicitSilu_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/linear_attention_gates_op_test/Float_ExplicitSwishAlias_run0",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime/test/contrib_ops/linear_attention_gates_op_test/Float_PerHead_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/linear_attention_gates_op_test/Float_Sigmoid_QwenLikeGeometry_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/linear_attention_gates_op_test/Float_Sigmoid_run0",
       "expected_result": "OK"
     },
     {
@@ -8745,6 +9765,30 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime/test/contrib_ops/matmul_4bits_test/Float32_4b_Accuracy4_ForceFp32DynamicMetadata_run0",
+      "expected_result": "test_data_set_0 output_0 (Y): FAIL - values differ"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/matmul_4bits_test/Float32_4b_Accuracy4_ForceFp32DynamicMetadata_run1",
+      "expected_result": "test_data_set_0 output_0 (Y): FAIL - values differ"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/matmul_4bits_test/Float32_4b_Accuracy4_ForceFp32_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/matmul_4bits_test/Float32_4b_Accuracy4_ForceFp32_run1",
+      "expected_result": "test_data_set_0 output_0 (Y): FAIL - values differ"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/matmul_4bits_test/Float32_4b_Accuracy4_ForceFp32_run2",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/matmul_4bits_test/Float32_4b_Accuracy4_ForceFp32_run3",
+      "expected_result": "test_data_set_0 output_0 (Y): FAIL - values differ"
+    },
+    {
       "path": "artifacts/onnxruntime/test/contrib_ops/matmul_4bits_test/Float32_4b_Accuracy4_run0",
       "expected_result": "OK"
     },
@@ -9322,6 +10366,10 @@
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/matmul_4bits_test/SharedPrepackedWeights_AsymmetricPackedScales_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/matmul_4bits_test/SharedPrepackedWeights_ForceFp32_run0",
       "expected_result": "OK"
     },
     {
@@ -13517,14 +14565,6 @@
       "expected_result": "OK"
     },
     {
-      "path": "artifacts/onnxruntime/test/contrib_ops/matmul_fpq4_test/MatMul2DBlkZp_run0",
-      "expected_result": "OK"
-    },
-    {
-      "path": "artifacts/onnxruntime/test/contrib_ops/matmul_fpq4_test/MatMul2DSym_run0",
-      "expected_result": "OK"
-    },
-    {
       "path": "artifacts/onnxruntime/test/contrib_ops/matmul_integer16_test/MatMulInteger16_1_run0",
       "expected_result": "OK"
     },
@@ -13737,6 +14777,14 @@
       "expected_result": "OK"
     },
     {
+      "path": "artifacts/onnxruntime/test/contrib_ops/moe_test/MoECpuLogHasCounterUpdateSchema_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/moe_test/MoECpuRoutingLogDisabledHasNoDecision_run0",
+      "expected_result": "OK"
+    },
+    {
       "path": "artifacts/onnxruntime/test/contrib_ops/moe_test/MoECpuTest_BasicSwiGLU_run0",
       "expected_result": "OK"
     },
@@ -13746,6 +14794,106 @@
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/moe_test/MoETest_Relu_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/moe_test/QMoETest_CPU_Int4_BlockWise_SwiGLU_AccuracyLevel4SelectsInt8_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/moe_test/QMoETest_CPU_Int4_BlockWise_SwiGLU_AccuracyLevel4SelectsInt8_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/moe_test/QMoETest_CPU_Int4_BlockWise_SwiGLU_AccuracyLevel4SelectsInt8_run2",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/moe_test/QMoETest_CPU_Int4_BlockWise_SwiGLU_Bias_Block64_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/moe_test/QMoETest_CPU_Int4_BlockWise_SwiGLU_Decode_PerExpertDispatch_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/moe_test/QMoETest_CPU_Int4_BlockWise_SwiGLU_Decode_SingleThread_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/moe_test/QMoETest_CPU_Int4_BlockWise_SwiGLU_Decode_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/moe_test/QMoETest_CPU_Int4_BlockWise_SwiGLU_DisabledByEnv_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/moe_test/QMoETest_CPU_Int4_BlockWise_SwiGLU_Fp16_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/moe_test/QMoETest_CPU_Int4_BlockWise_SwiGLU_Int8Activations_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/moe_test/QMoETest_CPU_Int4_BlockWise_SwiGLU_PolicyMatrix_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/moe_test/QMoETest_CPU_Int4_BlockWise_SwiGLU_PolicyMatrix_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/moe_test/QMoETest_CPU_Int4_BlockWise_SwiGLU_PolicyMatrix_run2",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/moe_test/QMoETest_CPU_Int4_BlockWise_SwiGLU_Prefill_PerExpertDispatch_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/moe_test/QMoETest_CPU_Int4_BlockWise_SwiGLU_Prefill_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/moe_test/QMoETest_CPU_Int4_BlockWise_SwiGLU_SharedPrePackedWeights_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/moe_test/QMoETest_CPU_Int4_BlockWise_SwiGLU_SharedPrePackedWeights_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/moe_test/QMoETest_CPU_Int4_BlockWise_SwiGLU_SingleBlockZeroPoints_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/moe_test/QMoETest_CPU_Int4_BlockWise_SwiGLU_ZeroPoints_Int8Activations_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/moe_test/QMoETest_CPU_Int4_BlockWise_SwiGLU_ZeroPoints_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/moe_test/QMoETest_CPU_Int8_BlockWise_SwiGLU_DisabledByEnv_run0",
+      "expected_result": "test_data_set_0 output_0 (output): FAIL - values differ"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/moe_test/QMoETest_CPU_Int8_BlockWise_SwiGLU_ForcedFp32FallsBackToDequantize_run0",
+      "expected_result": "test_data_set_0 output_0 (output): FAIL - values differ"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/moe_test/QMoETest_CPU_Int8_BlockWise_SwiGLU_Int8Activations_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/moe_test/QMoETest_CPU_Int8_BlockWise_SwiGLU_ZeroPoints_Int8Activations_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/moe_test/QMoETest_CPU_Int8_BlockWise_SwiGLU_run0",
       "expected_result": "OK"
     },
     {
@@ -13778,6 +14926,18 @@
     },
     {
       "path": "artifacts/onnxruntime/test/contrib_ops/mrotary_embedding_op_test/SectionedRank3_run1",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/multihead_attention_op_test/CpuSharedCacheCopiesEachHeadFromCorrectInputStride_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/multihead_attention_op_test/CpuSharedCacheInitializerOnlyUsesPastSequenceLength_run0",
+      "expected_result": "OK"
+    },
+    {
+      "path": "artifacts/onnxruntime/test/contrib_ops/multihead_attention_op_test/CpuSharedCacheInitializerOnlyUsesPastSequenceLength_run1",
       "expected_result": "OK"
     },
     {

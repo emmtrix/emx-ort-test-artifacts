@@ -1,0 +1,18 @@
+{
+  "expects_failure": true,
+  "expected_failure_substring": "Unexpected axis value",
+  "outputs": [
+    {
+      "name": "Y",
+      "relative_error": null,
+      "absolute_error": null,
+      "sort_output": false
+    },
+    {
+      "name": "Mean",
+      "relative_error": null,
+      "absolute_error": null,
+      "sort_output": false
+    }
+  ]
+}
