@@ -1,0 +1,33 @@
+{
+  "expects_failure": false,
+  "expected_failure_substring": "",
+  "included_providers": [
+    "CPU"
+  ],
+  "outputs": [
+    {
+      "name": "output",
+      "relative_error": null,
+      "absolute_error": null,
+      "sort_output": false
+    },
+    {
+      "name": "",
+      "relative_error": null,
+      "absolute_error": null,
+      "sort_output": false
+    },
+    {
+      "name": "",
+      "relative_error": null,
+      "absolute_error": null,
+      "sort_output": false
+    },
+    {
+      "name": "output_qk",
+      "relative_error": null,
+      "absolute_error": null,
+      "sort_output": false
+    }
+  ]
+}
