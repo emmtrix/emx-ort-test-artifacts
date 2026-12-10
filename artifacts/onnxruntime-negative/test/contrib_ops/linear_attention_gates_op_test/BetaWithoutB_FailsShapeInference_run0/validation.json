@@ -1,0 +1,21 @@
+{
+  "expects_failure": true,
+  "expected_failure_substring": "The b input is required when the beta output is requested",
+  "included_providers": [
+    "CPU"
+  ],
+  "outputs": [
+    {
+      "name": "decay",
+      "relative_error": null,
+      "absolute_error": null,
+      "sort_output": false
+    },
+    {
+      "name": "beta",
+      "relative_error": null,
+      "absolute_error": null,
+      "sort_output": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "expects_failure": false,
+  "expected_failure_substring": "",
+  "included_providers": [
+    "CPU"
+  ],
+  "outputs": [
+    {
+      "name": "decay",
+      "relative_error": 0.0020000000949949026,
+      "absolute_error": 0.0020000000949949026,
+      "sort_output": false
+    },
+    {
+      "name": "beta",
+      "relative_error": 0.0020000000949949026,
+      "absolute_error": 0.0020000000949949026,
+      "sort_output": false
+    }
+  ]
+}

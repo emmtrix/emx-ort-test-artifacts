@@ -12,7 +12,13 @@ from pathlib import Path
 import numpy as np
 import onnx
 import onnxruntime as ort
-from onnx import numpy_helper
+from onnx import helper, numpy_helper
+
+# ONNX bfloat16 has no native numpy counterpart: onnx exposes it through an
+# extension dtype that numpy classifies as "void", and ORT refuses to convert
+# it in either direction. Tensors of this type are therefore fed and read back
+# as raw bytes, and compared as float32.
+BFLOAT16_DTYPE = helper.tensor_dtype_to_np_dtype(onnx.TensorProto.BFLOAT16)
 
 
 def dataset_sort_key(path: Path) -> tuple[int, str]:
@@ -139,6 +145,18 @@ def maybe_sort_array(array: np.ndarray, *, enabled: bool) -> np.ndarray:
     return np.sort(flattened, axis=None)
 
 
+def is_float_like(dtype: np.dtype) -> bool:
+    """Return whether a dtype holds floating-point values numpy may not classify."""
+    return bool(np.issubdtype(dtype, np.inexact)) or dtype == BFLOAT16_DTYPE
+
+
+def as_comparable_array(array: np.ndarray) -> np.ndarray:
+    """Return an array numpy can compare numerically, widening bfloat16."""
+    if array.dtype == BFLOAT16_DTYPE:
+        return array.astype(np.float32)
+    return array
+
+
 def compare_arrays(
     actual: np.ndarray,
     expected: np.ndarray,
@@ -157,13 +175,17 @@ def compare_arrays(
     actual_for_compare = maybe_sort_array(actual, enabled=sort_output)
     expected_for_compare = maybe_sort_array(expected, enabled=sort_output)
 
-    if np.issubdtype(actual.dtype, np.inexact):
+    if is_float_like(actual.dtype):
         if atol is None or rtol is None:
             default_atol, default_rtol = default_tolerances(expected.dtype)
             atol = default_atol if atol is None else atol
             rtol = default_rtol if rtol is None else rtol
         if np.allclose(
-            actual_for_compare, expected_for_compare, rtol=rtol, atol=atol, equal_nan=True
+            as_comparable_array(actual_for_compare),
+            as_comparable_array(expected_for_compare),
+            rtol=rtol,
+            atol=atol,
+            equal_nan=True,
         ):
             return True, "allclose"
 
@@ -188,18 +210,19 @@ def create_input_ort_value(input_proto: onnx.TensorProto) -> ort.OrtValue:
     """Create an OrtValue from one serialized input TensorProto."""
     array = numpy_helper.to_array(input_proto)
     fallback_onnx_type = input_proto.data_type
-    fallback_dtype_names = {"int4", "uint4"}
+    fallback_dtype_names = {"int4", "uint4", BFLOAT16_DTYPE.name}
 
     try:
         return ort.OrtValue.ortvalue_from_numpy(array)
     except RuntimeError:
         if array.dtype.name not in fallback_dtype_names:
             raise
-        # For int4/uint4, numpy stores one element per byte (unpacked) but ORT
-        # expects the data in the packed TensorProto wire format (two nibbles per
-        # byte).  Create an OrtValue with the correct shape and element type,
-        # then copy the raw packed bytes from the TensorProto directly into its
-        # data buffer to avoid the unpacked-vs-packed mismatch.
+        # ORT cannot build these element types from a numpy array: int4/uint4
+        # because numpy stores one element per byte while ORT expects the packed
+        # TensorProto wire format (two nibbles per byte), bfloat16 because it has
+        # no numpy counterpart at all. Create an OrtValue with the correct shape
+        # and element type, then copy the raw TensorProto bytes directly into its
+        # data buffer.
         ort_value = ort.OrtValue.ortvalue_from_shape_and_type(
             list(input_proto.dims), fallback_onnx_type
         )
@@ -211,7 +234,19 @@ def create_input_ort_value(input_proto: onnx.TensorProto) -> ort.OrtValue:
 def requires_ort_value_feed(input_proto: onnx.TensorProto) -> bool:
     """Return whether an input requires run_with_ort_values for replay."""
     array = numpy_helper.to_array(input_proto)
-    return array.dtype.name in {"int4", "uint4"}
+    return array.dtype.name in {"int4", "uint4", BFLOAT16_DTYPE.name}
+
+
+def ort_value_to_array(value: ort.OrtValue) -> np.ndarray:
+    """Convert one computed OrtValue to a numpy array, reading raw bytes if needed."""
+    try:
+        return np.asarray(value.numpy())
+    except RuntimeError:
+        dtype = helper.tensor_dtype_to_np_dtype(value.element_type())
+        shape = tuple(value.shape())
+        element_count = int(np.prod(shape, dtype=np.int64))
+        raw_bytes = ctypes.string_at(value.data_ptr(), element_count * dtype.itemsize)
+        return np.frombuffer(raw_bytes, dtype=dtype).reshape(shape).copy()
 
 
 def is_sparse_input_type(input_type: str) -> bool:
@@ -314,7 +349,7 @@ def validate_dataset_result(
                 [output.name for output in session_outputs],
                 feeds,
             )
-            actual_outputs = [np.asarray(output.numpy()) for output in computed_outputs]
+            actual_outputs = [ort_value_to_array(output) for output in computed_outputs]
         else:
             feeds = {}
             for input_info, input_proto in zip(session_inputs, input_tensors, strict=True):

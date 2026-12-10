@@ -1,0 +1,18 @@
+{
+  "expects_failure": true,
+  "expected_failure_substring": "must either all be provided or all be omitted",
+  "outputs": [
+    {
+      "name": "output",
+      "relative_error": null,
+      "absolute_error": 0.25,
+      "sort_output": false
+    },
+    {
+      "name": "mask_index",
+      "relative_error": null,
+      "absolute_error": null,
+      "sort_output": false
+    }
+  ]
+}

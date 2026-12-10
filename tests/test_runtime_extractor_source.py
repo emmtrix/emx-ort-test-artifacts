@@ -6,6 +6,7 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[1]
 EXTRACTOR_CPP = REPO_ROOT / "tools" / "cpp" / "runtime_extractor" / "ort_runtime_extractor.cpp"
 CAPTURE_CPP = REPO_ROOT / "tools" / "cpp" / "runtime_extractor" / "ort_runtime_capture.cpp"
+CMAKELISTS = REPO_ROOT / "tools" / "cpp" / "runtime_extractor" / "CMakeLists.txt"
 
 
 def test_runtime_extractor_env_uses_single_thread_global_pools() -> None:
@@ -42,3 +43,10 @@ def test_runtime_capture_strips_disabled_gtest_prefix_from_artifact_names() -> N
     assert 'constexpr std::string_view kDisabledPrefix = "DISABLED_";' in source
     assert "record.test_name = StripDisabledGtestPrefix(test_info->name());" in source
     assert "CaptureCollector::Instance().AllocateRunIndex(test_suite, test_name)" in source
+
+
+def test_runtime_extractor_includes_public_c_api_session_directory() -> None:
+    """Resolve unqualified "onnxruntime_c_api.h" includes from public provider headers."""
+    source = CMAKELISTS.read_text(encoding="utf-8")
+
+    assert '"${EMX_ORT_SOURCE_ROOT}/include/onnxruntime/core/session"' in source

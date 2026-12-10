@@ -1,0 +1,21 @@
+{
+  "expects_failure": true,
+  "expected_failure_substring": "src_tokens must be a 1-D tensor",
+  "included_providers": [
+    "CPU"
+  ],
+  "outputs": [
+    {
+      "name": "tokens",
+      "relative_error": null,
+      "absolute_error": null,
+      "sort_output": false
+    },
+    {
+      "name": "suffix_match_idx",
+      "relative_error": null,
+      "absolute_error": null,
+      "sort_output": false
+    }
+  ]
+}
