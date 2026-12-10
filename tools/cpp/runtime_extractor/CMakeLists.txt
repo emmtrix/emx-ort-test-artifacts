@@ -34,6 +34,9 @@ function(emx_apply_runtime_extractor_target_settings target_name)
   target_include_directories(
       "${target_name}"
     PRIVATE
+      # Forwarding headers for ORT test helpers that exist at two paths at once;
+      # searched first so the legacy path resolves to the canonical copy.
+      "${CMAKE_BINARY_DIR}/generated/shims"
       "${EMX_ORT_REPO_ROOT}"
       "${EMX_ORT_SOURCE_ROOT}/onnxruntime"
       "${EMX_ORT_SOURCE_ROOT}/include/onnxruntime"

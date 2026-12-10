@@ -330,6 +330,50 @@ def write_runtime_extra_includes_header(
     )
 
 
+def write_duplicate_test_header_shims(build_dir: Path, ort_repo_root: Path) -> list[Path]:
+    """Shadow legacy test helper headers that ORT also ships under test/.
+
+    A few helper headers exist at two paths at once, for example
+    test/util/include/compare_ortvalue.h and test/util/include/test/compare_ortvalue.h.
+    Both guard with #pragma once, which works per file, so a translation unit that
+    reaches one header through each path sees the same types defined twice. ORT's own
+    build never merges those sources into one translation unit; this extractor does.
+
+    The canonical copy under test/ is identical or a superset, so write forwarding
+    headers for both spellings of the legacy path into a shim include directory that
+    is searched before the ONNX Runtime source tree.
+    """
+    legacy_include_relative = Path("test") / "util" / "include"
+    legacy_include_root = ort_repo_root / "onnxruntime" / legacy_include_relative
+    canonical_include_root = legacy_include_root / "test"
+    shim_root = build_dir / "generated" / "shims"
+    shims: list[Path] = []
+
+    for legacy_header in sorted(legacy_include_root.glob("*.h")):
+        if not (canonical_include_root / legacy_header.name).exists():
+            continue
+        canonical_include = (
+            legacy_include_relative / "test" / legacy_header.name
+        ).as_posix()
+        forwarding_header = "\n".join(
+            [
+                "#pragma once",
+                "",
+                f'#include "{canonical_include}"',
+                "",
+            ]
+        )
+        for shim_path in (
+            shim_root / legacy_header.name,
+            shim_root / legacy_include_relative / legacy_header.name,
+        ):
+            shim_path.parent.mkdir(parents=True, exist_ok=True)
+            shim_path.write_text(forwarding_header, encoding="utf-8")
+            shims.append(shim_path)
+
+    return sorted(shims)
+
+
 def write_runtime_target_manifest(
     build_dir: Path,
     source_files: list[Path],
@@ -714,6 +758,7 @@ def run_runtime_pipeline(
         source_root_relative,
     )
 
+    write_duplicate_test_header_shims(build_dir, ort_repo_root)
     configure_runtime_extractor(cmake_binary, build_dir, ort_repo_root)
     extractor_binaries = build_runtime_extractors(
         cmake_binary,

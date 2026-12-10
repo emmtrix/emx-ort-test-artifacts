@@ -170,6 +170,37 @@ def test_helper_source_files_skips_webgpu_provider_helpers(tmp_path: Path) -> No
     assert helper_sources == [graph_source.resolve()]
 
 
+def test_write_duplicate_test_header_shims_forwards_legacy_paths(tmp_path: Path) -> None:
+    """Forward both spellings of a duplicated test helper header to the canonical copy."""
+    module = load_script_module()
+    ort_repo_root = tmp_path / "onnxruntime-org"
+    legacy_include_root = ort_repo_root / "onnxruntime" / "test" / "util" / "include"
+    canonical_include_root = legacy_include_root / "test"
+    canonical_include_root.mkdir(parents=True, exist_ok=True)
+
+    for name in ("compare_ortvalue.h", "temp_dir.h"):
+        (legacy_include_root / name).write_text("// legacy\n", encoding="utf-8")
+    (canonical_include_root / "compare_ortvalue.h").write_text("// canonical\n", encoding="utf-8")
+
+    build_dir = tmp_path / "build"
+    shims = module.write_duplicate_test_header_shims(build_dir, ort_repo_root)
+
+    shim_root = build_dir / "generated" / "shims"
+    assert shims == sorted(
+        [
+            shim_root / "compare_ortvalue.h",
+            shim_root / "test" / "util" / "include" / "compare_ortvalue.h",
+        ]
+    )
+    for shim in shims:
+        assert '#include "test/util/include/test/compare_ortvalue.h"' in shim.read_text(
+            encoding="utf-8"
+        )
+
+    # A header that exists only at the legacy path needs no forwarding.
+    assert not (shim_root / "temp_dir.h").exists()
+
+
 def test_run_runtime_extractor_includes_disabled_gtest_cases(
     tmp_path: Path,
     monkeypatch,
