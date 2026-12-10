@@ -1,0 +1,30 @@
+{
+  "expects_failure": true,
+  "expected_failure_substring": "capture_count must have shape (batch_size)",
+  "outputs": [
+    {
+      "name": "hash_ids",
+      "relative_error": null,
+      "absolute_error": null,
+      "sort_output": false
+    },
+    {
+      "name": "",
+      "relative_error": null,
+      "absolute_error": null,
+      "sort_output": false
+    },
+    {
+      "name": "",
+      "relative_error": null,
+      "absolute_error": null,
+      "sort_output": false
+    },
+    {
+      "name": "state_update",
+      "relative_error": null,
+      "absolute_error": null,
+      "sort_output": false
+    }
+  ]
+}

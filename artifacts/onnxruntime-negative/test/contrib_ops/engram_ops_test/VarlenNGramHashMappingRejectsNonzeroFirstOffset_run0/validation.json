@@ -1,0 +1,21 @@
+{
+  "expects_failure": true,
+  "expected_failure_substring": "cumulative_sequence_length[0] must be 0",
+  "included_providers": [
+    "CPU"
+  ],
+  "outputs": [
+    {
+      "name": "hash_ids",
+      "relative_error": null,
+      "absolute_error": null,
+      "sort_output": false
+    },
+    {
+      "name": "present_ids",
+      "relative_error": null,
+      "absolute_error": null,
+      "sort_output": false
+    }
+  ]
+}
